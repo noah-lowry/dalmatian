@@ -14,8 +14,8 @@ import {
     underline,
 } from "discord.js";
 import { FYW_MINIS, SCOTTYLABS_URL } from "../constants.js";
-import SyllabiData from "../data/course-api.syllabi.json" with { type: "json" };
-import CoursesData from "../data/finalCourseJSON.json" with { type: "json" };
+import SyllabiData from "../data/course_syllabus_sources.json" with { type: "json" };
+import CoursesData from "../data/course_listings.json" with { type: "json" };
 import { parseAndEvaluate } from "../modules/operator-parser.ts";
 import type { SlashCommand } from "../types.d.ts";
 import { EmbedPaginator } from "../utils/EmbedPaginator.ts";

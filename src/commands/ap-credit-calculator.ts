@@ -6,13 +6,13 @@ import {
     SlashCommandBuilder,
 } from "discord.js";
 import { DEFAULT_EMBED_COLOR, SCHOOLS, SCOTTYLABS_URL } from "../constants.js";
-import apCoursesData from "../data/ap-courses.json" with { type: "json" };
-import apCreditData from "../data/ap-credit.json" with { type: "json" };
-import CoursesData from "../data/finalCourseJSON.json" with { type: "json" };
-import CITGenedData from "../data/geneds/CITgeneds.json" with { type: "json" };
-import DCGenedData from "../data/geneds/DCgeneds.json" with { type: "json" };
-import MCSGenedData from "../data/geneds/MCSgeneds.json" with { type: "json" };
-import SCSGenedData from "../data/geneds/SCSgeneds.json" with { type: "json" };
+import apCoursesData from "../data/highschool/ap_courses.json" with { type: "json" };
+import apCreditData from "../data/highschool/ap_credit.json" with { type: "json" };
+import CoursesData from "../data/course_listings.json" with { type: "json" };
+import CITGenedData from "../data/geneds/cit_geneds.json" with { type: "json" };
+import DCGenedData from "../data/geneds/dc_geneds.json" with { type: "json" };
+import MCSGenedData from "../data/geneds/mcs_geneds.json" with { type: "json" };
+import SCSGenedData from "../data/geneds/scs_geneds.json" with { type: "json" };
 import type { SlashCommand } from "../types.d.ts";
 import {
     type SetupField,
